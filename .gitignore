@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+server/data/chromadb/
+server/data/data/
+.DS_Store
+.commandcode/
+-p/
+VWO Login Dashboard Test Plan.pdf
+VWO Login Dashboard Test Plan.docx
