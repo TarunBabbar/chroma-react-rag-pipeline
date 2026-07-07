@@ -74,6 +74,11 @@ npm run dev --host
 ```
 
 Then open `http://localhost:5173` in your browser.
+
+![RAG Pipeline UI](screenshot.png)
+
+*Three-panel UI showing document ingestion, query input, retrieved chunks with similarity scores, and LLM answer.*
+
 3. Drop a PDF, DOC, or DOCX into `server/data/data/`.
 4. Watch the live ingestion pipeline in the left panel (extracting → chunking → embedding → storing).
 5. Ask a question in the center panel — answer renders with full markdown (tables, code blocks, lists).
