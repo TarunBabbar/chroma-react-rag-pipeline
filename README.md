@@ -57,17 +57,20 @@ npm run dev --host
 ## Usage (3 terminals)
 
 ### Terminal 1 — ChromaDB
+
 ```bash
 chroma run --path .\data\chromadb\ --host 0.0.0.0
 ```
 
 ### Terminal 2 — Server
+
 ```bash
 cd server
 npm run dev
 ```
 
 ### Terminal 3 — Client
+
 ```bash
 cd client
 npm run dev --host
@@ -83,7 +86,7 @@ The application features a clean, three-panel dashboard designed for transparenc
 
 ### Layout
 
-- **Left Panel — Documents**: 
+- **Left Panel — Documents**:
   - Upload and manage documents (PDF, DOC, DOCX)
   - Real-time ingestion progress with live status updates via Server-Sent Events (SSE)
   - Shows document count, chunk count, and connection status
@@ -110,31 +113,32 @@ The application features a clean, three-panel dashboard designed for transparenc
 
 ## API Endpoints
 
-| Method | Path | Purpose |
-|--------|------|---------|
-| GET | `/api/health` | Health + ChromaDB connectivity |
-| GET | `/api/documents` | List all ingested documents |
-| GET | `/api/stats` | Aggregate stats |
-| POST | `/api/query` | Run RAG pipeline |
-| GET | `/api/events/ingestion` | SSE ingestion stream |
+| Method | Path                    | Purpose                        |
+| ------ | ----------------------- | ------------------------------ |
+| GET    | `/api/health`           | Health + ChromaDB connectivity |
+| GET    | `/api/documents`        | List all ingested documents    |
+| GET    | `/api/stats`            | Aggregate stats                |
+| POST   | `/api/query`            | Run RAG pipeline               |
+| GET    | `/api/events/ingestion` | SSE ingestion stream           |
 
 ## Environment Variables
 
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `PORT` | `3001` | Server port |
-| `CHROMA_COLLECTION_NAME` | `rag_explorer` | ChromaDB collection name |
-| `OLLAMA_BASE_URL` | `http://localhost:11500` | Ollama endpoint (legacy, unused) |
-| `OPENROUTER_API_KEY` | — | OpenRouter API key |
-| `OPENROUTER_MODEL` | `openrouter/free` | LLM model (auto-router across free models) |
-| `CHUNK_SIZE` | `1000` | Characters per chunk |
-| `CHUNK_OVERLAP` | `200` | Overlap between chunks |
-| `MAX_TOKENS` | `1024` | Max LLM response tokens |
-| `FRONTEND_URL` | `http://localhost:5173` | CORS origin |
+| Variable                 | Default                  | Description                                |
+| ------------------------ | ------------------------ | ------------------------------------------ |
+| `PORT`                   | `3001`                   | Server port                                |
+| `CHROMA_COLLECTION_NAME` | `rag_explorer`           | ChromaDB collection name                   |
+| `OLLAMA_BASE_URL`        | `http://localhost:11500` | Ollama endpoint (legacy, unused)           |
+| `OPENROUTER_API_KEY`     | —                        | OpenRouter API key                         |
+| `OPENROUTER_MODEL`       | `openrouter/free`        | LLM model (auto-router across free models) |
+| `CHUNK_SIZE`             | `1000`                   | Characters per chunk                       |
+| `CHUNK_OVERLAP`          | `200`                    | Overlap between chunks                     |
+| `MAX_TOKENS`             | `1024`                   | Max LLM response tokens                    |
+| `FRONTEND_URL`           | `http://localhost:5173`  | CORS origin                                |
 
 ## Data Flow
 
 ### Ingestion (file → vector store)
+
 ```
 PDF/DOCX → chokidar → mammoth/pdf-parse → chunker (size=1000, overlap=200)
   → OpenRouter embeddings (text-embedding-3-small, batch=20)
@@ -142,6 +146,7 @@ PDF/DOCX → chokidar → mammoth/pdf-parse → chunker (size=1000, overlap=200)
 ```
 
 ### Query (question → answer)
+
 ```
 Question → OpenRouter embedding → ChromaDB vector search (topK=4)
   → context building → OpenRouter LLM (openrouter/free) → answer + chunks

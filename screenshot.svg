@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="48" fill="url(#header)" rx="0"/>
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Logo text -->
+  <text x="24" y="30" fill="#34d399" font-size="16" font-weight="bold">RAG</text>
+  <text x="58" y="30" fill="#94a3b8" font-size="16" font-weight="300">Explorer</text>
+  <text x="140" y="30" fill="#475569" font-size="11">| Retrieval-Augmented Generation Pipeline Visualizer</text>
+
+  <!-- Header right side - stats -->
+  <rect x="920" y="14" width="80" height="20" rx="4" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="933" y="28" fill="#64748b" font-size="11">1 document</text>
+
+  <rect x="1008" y="14" width="60" height="20" rx="4" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="1021" y="28" fill="#64748b" font-size="11">8 chunks</text>
+
+  <!-- Green dot for connected -->
+  <circle cx="1105" cy="24" r="5" fill="#34d399"/>
+  <text x="1116" y="28" fill="#64748b" font-size="11">Connected</text>
+
+  <!-- Divider lines between panels -->
+  <line x1="320" y1="48" x2="320" y2="700" stroke="#1e293b" stroke-width="1"/>
+  <line x1="870" y1="48" x2="870" y2="700" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- LEFT PANEL - Documents -->
+  <rect x="0" y="48" width="320" height="652" fill="#0f172a" opacity="0.7"/>
+
+  <!-- Panel header -->
+  <rect x="0" y="48" width="320" height="40" fill="#1e293b" opacity="0.5"/>
+  <rect x="16" y="60" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="36" y="72" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1">DOCUMENTS</text>
+
+  <!-- Document cards -->
+  <rect x="16" y="100" width="288" height="60" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <rect x="28" y="116" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="50" y="128" fill="#cbd5e1" font-size="12" font-weight="500">VWO Login Dashboard Test Plan.docx</text>
+  <text x="50" y="144" fill="#64748b" font-size="11">8 chunks</text>
+  <circle cx="278" cy="128" r="5" fill="#34d399"/>
+  <text x="288" y="131" fill="#94a3b8" font-size="10">Ready</text>
+
+  <!-- Ingestion status -->
+  <rect x="16" y="172" width="288" height="50" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1" opacity="0.6"/>
+  <circle cx="34" cy="192" r="5" fill="#fbbf24" opacity="0.6"/>
+  <text x="46" y="195" fill="#94a3b8" font-size="11" opacity="0.6">VWO Login Dashboard Test Plan.docx</text>
+  <rect x="28" y="204" width="264" height="6" rx="3" fill="#334155"/>
+  <rect x="28" y="204" width="200" height="6" rx="3" fill="#34d399"/>
+  <text x="28" y="216" fill="#64748b" font-size="10">Complete (8 chunks, 1244ms)</text>
+
+  <!-- Activity section -->
+  <rect x="16" y="240" width="12" height="12" rx="2" fill="#475569"/>
+  <text x="34" y="250" fill="#475569" font-size="11">Recent Activity</text>
+  <circle cx="28" cy="270" r="3" fill="#475569"/>
+  <text x="38" y="273" fill="#475569" font-size="10">VWO Login Dashboard Test Plan.docx  Complete</text>
+
+  <!-- CENTER PANEL - Query & Answer -->
+  <rect x="320" y="48" width="550" height="652" fill="#0f172a" opacity="0.5"/>
+
+  <!-- Panel header -->
+  <rect x="320" y="48" width="550" height="40" fill="#1e293b" opacity="0.3"/>
+  <rect x="336" y="60" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="356" y="72" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1">QUERY &amp; ANSWER</text>
+
+  <!-- Query input -->
+  <rect x="336" y="100" width="518" height="64" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="348" y="124" fill="#475569" font-size="12">How do I test authentication for VWO login?</text>
+  <rect x="804" y="112" width="36" height="36" rx="6" fill="#059669"/>
+  <rect x="815" y="123" width="14" height="14" rx="2" fill="white"/>
+
+  <!-- Answer section -->
+  <rect x="336" y="180" width="518" height="320" rx="6" fill="#1e293b" opacity="0.3"/>
+
+  <!-- Markdown rendered answer -->
+  <rect x="348" y="192" width="494" height="3" rx="1.5" fill="#34d399" opacity="0.4"/>
+
+  <text x="348" y="216" fill="#cbd5e1" font-size="13" font-weight="600">Authentication Test Cases for VWO Login Dashboard</text>
+
+  <text x="348" y="244" fill="#94a3b8" font-size="12">Here are the key authentication test cases derived from the VWO Login Dashboard Test Plan:</text>
+
+  <text x="348" y="272" fill="#34d399" font-size="12" font-weight="600">1. Invalid Credentials</text>
+  <text x="348" y="290" fill="#94a3b8" font-size="11">Verify that login fails with correct error message when username or password is wrong.</text>
+
+  <text x="348" y="318" fill="#34d399" font-size="12" font-weight="600">2. Expired Token</text>
+  <text x="348" y="336" fill="#94a3b8" font-size="11">Access is denied and user is prompted to re-authenticate when a JWT/session token has expired.</text>
+
+  <text x="348" y="364" fill="#34d399" font-size="12" font-weight="600">3. Account Lockout</text>
+  <text x="348" y="382" fill="#94a3b8" font-size="11">After a configured number of failed login attempts the account is locked.</text>
+
+  <text x="348" y="410" fill="#34d399" font-size="12" font-weight="600">4. MFA Bypass Attempts</text>
+  <text x="348" y="428" fill="#94a3b8" font-size="11">Verify that multi-factor authentication cannot be circumvented.</text>
+
+  <text x="348" y="456" fill="#34d399" font-size="12" font-weight="600">5. Session Timeout</text>
+  <text x="348" y="474" fill="#94a3b8" font-size="11">Session is automatically terminated after period of inactivity.</text>
+
+  <!-- Metadata bar at bottom -->
+  <line x1="320" y1="645" x2="870" y2="645" stroke="#1e293b" stroke-width="1"/>
+  <rect x="320" y="645" width="550" height="55" fill="#1e293b" opacity="0.5"/>
+  <text x="336" y="668" fill="#64748b" font-size="11">
+    <tspan fill="#475569">Model: </tspan>free
+    <tspan x="450" fill="#475569">Time: </tspan>10.5s
+    <tspan x="560" fill="#475569">Tokens: </tspan>2135
+  </text>
+
+  <!-- Context toggle -->
+  <rect x="336" y="678" width="12" height="12" rx="2" fill="#475569"/>
+  <text x="354" y="689" fill="#475569" font-size="10">Context sent to LLM (4517 chars)</text>
+
+  <!-- RIGHT PANEL - Retrieved Chunks -->
+  <rect x="870" y="48" width="330" height="652" fill="#0f172a" opacity="0.6"/>
+
+  <!-- Panel header -->
+  <rect x="870" y="48" width="330" height="40" fill="#1e293b" opacity="0.4"/>
+  <rect x="886" y="60" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="906" y="72" fill="#94a3b8" font-size="13" font-weight="600" letter-spacing="1">RETRIEVED CHUNKS</text>
+
+  <!-- Chunk cards -->
+  <text x="886" y="98" fill="#64748b" font-size="11">Retrieved 4 chunks</text>
+
+  <!-- Chunk 1 -->
+  <rect x="870" y="108" width="330" height="112" rx="0"/>
+  <rect x="886" y="118" width="298" height="92" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="902" cy="136" r="8" fill="#334155"/>
+  <text x="898" y="140" fill="#94a3b8" font-size="10" font-weight="bold">1</text>
+  <rect x="916" y="128" width="46" height="18" rx="4" fill="#065f46" stroke="#047857" stroke-width="1"/>
+  <text x="922" y="140" fill="#34d399" font-size="9" font-weight="500">92.3%</text>
+  <rect x="886" y="150" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="904" y="161" fill="#64748b" font-size="10">VWO Login Dashboard...</text>
+  <text x="886" y="188" fill="#94a3b8" font-size="10" opacity="0.8">Failure Scenarios: Testing invalid credentials, expired tokens, account lockouts, MFA bypass attempts.</text>
+  <rect x="886" y="200" width="298" height="3" rx="1.5" fill="#334155"/>
+  <rect x="886" y="200" width="276" height="3" rx="1.5" fill="#34d399"/>
+
+  <!-- Chunk 2 -->
+  <rect x="886" y="228" width="298" height="92" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="902" cy="246" r="8" fill="#334155"/>
+  <text x="898" y="250" fill="#94a3b8" font-size="10" font-weight="bold">2</text>
+  <rect x="916" y="238" width="46" height="18" rx="4" fill="#065f46" stroke="#047857" stroke-width="1"/>
+  <text x="922" y="250" fill="#34d399" font-size="9" font-weight="500">87.1%</text>
+  <rect x="886" y="260" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="904" y="271" fill="#64748b" font-size="10">Session Management...</text>
+  <text x="886" y="298" fill="#94a3b8" font-size="10" opacity="0.8">Session Management: Testing session timeouts (idle and absolute), token invalidation on logout...</text>
+  <rect x="886" y="310" width="298" height="3" rx="1.5" fill="#334155"/>
+  <rect x="886" y="310" width="261" height="3" rx="1.5" fill="#34d399"/>
+
+  <!-- Chunk 3 -->
+  <rect x="886" y="338" width="298" height="92" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="902" cy="356" r="8" fill="#334155"/>
+  <text x="898" y="360" fill="#94a3b8" font-size="10" font-weight="bold">3</text>
+  <rect x="916" y="348" width="46" height="18" rx="4" fill="#78350f" stroke="#92400e" stroke-width="1"/>
+  <text x="922" y="360" fill="#fbbf24" font-size="9" font-weight="500">65.4%</text>
+  <rect x="886" y="370" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="904" y="381" fill="#64748b" font-size="10">Data Validation...</text>
+  <text x="886" y="408" fill="#94a3b8" font-size="10" opacity="0.8">Data Validation: Boundary testing for all input fields, min/max length, allowed characters...</text>
+  <rect x="886" y="420" width="298" height="3" rx="1.5" fill="#334155"/>
+  <rect x="886" y="420" width="195" height="3" rx="1.5" fill="#fbbf24"/>
+
+  <!-- Chunk 4 -->
+  <rect x="886" y="448" width="298" height="92" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="902" cy="466" r="8" fill="#334155"/>
+  <text x="898" y="470" fill="#94a3b8" font-size="10" font-weight="bold">4</text>
+  <rect x="916" y="458" width="46" height="18" rx="4" fill="#7f1d1d" stroke="#991b1b" stroke-width="1"/>
+  <text x="922" y="470" fill="#f87171" font-size="9" font-weight="500">42.8%</text>
+  <rect x="886" y="480" width="14" height="14" rx="2" fill="#64748b"/>
+  <text x="904" y="491" fill="#64748b" font-size="10">Authentication Security...</text>
+  <text x="886" y="518" fill="#94a3b8" font-size="10" opacity="0.8">Authentication Security: Brute Force/Dictionary Attacks testing, Rate Limiting enforcement...</text>
+  <rect x="886" y="530" width="298" height="3" rx="1.5" fill="#334155"/>
+  <rect x="886" y="530" width="128" height="3" rx="1.5" fill="#f87171"/>
+</svg>
