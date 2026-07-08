@@ -75,21 +75,38 @@ npm run dev --host
 
 Then open `http://localhost:5173` in your browser.
 
-![RAG Pipeline UI](screenshot.png)
+## UI Overview
 
-*Three-panel UI showing document ingestion, query input, retrieved chunks with similarity scores, and LLM answer.*
+![RAG Pipeline UI](screenshot.svg)
 
-3. Drop a PDF, DOC, or DOCX into `server/data/data/`.
-4. Watch the live ingestion pipeline in the left panel (extracting → chunking → embedding → storing).
-5. Ask a question in the center panel — answer renders with full markdown (tables, code blocks, lists).
-6. See the top-4 retrieved chunks ranked by similarity score in the right panel (expandable cards).
+The application features a clean, three-panel dashboard designed for transparency in the RAG pipeline:
 
-## UI Layout
+### Layout
 
-Three-panel layout:
-- **Left**: Documents list + live ingestion progress via SSE
-- **Center**: Query input (pinned top), scrollable answer with markdown rendering, metadata bar (model/time/tokens) pinned at bottom
-- **Right**: Retrieved chunks with similarity badges, relevance bars, and expandable text
+- **Left Panel — Documents**: 
+  - Upload and manage documents (PDF, DOC, DOCX)
+  - Real-time ingestion progress with live status updates via Server-Sent Events (SSE)
+  - Shows document count, chunk count, and connection status
+  - Visual progress bars indicating ingestion completion
+
+- **Center Panel — Query & Answer**:
+  - **Query Input** (pinned top): Type your question to search across ingested documents
+  - **Answer Display** (scrollable): LLM-generated answer with full markdown rendering (tables, code blocks, lists, bold, italics)
+  - **Metadata Bar** (pinned bottom): Shows model used, response time, and token count
+  - Context preview toggle: View the exact context sent to the LLM
+
+- **Right Panel — Retrieved Chunks**:
+  - Top-4 most relevant chunks ranked by semantic similarity
+  - **Similarity Badge**: Colored badge (green 90%+, amber 60-90%, red <60%) showing relevance score
+  - **Relevance Bar**: Visual indicator of match strength
+  - **Expandable Cards**: Click to expand full chunk text with document source
+
+### Quick Start
+
+1. Drop a PDF, DOC, or DOCX into `server/data/data/`
+2. Watch the live ingestion pipeline in the left panel (extracting → chunking → embedding → storing)
+3. Ask a question in the center panel — answer renders with full markdown
+4. See the top-4 retrieved chunks ranked by similarity score in the right panel
 
 ## API Endpoints
 
